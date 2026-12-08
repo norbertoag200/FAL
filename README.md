@@ -1,6 +1,6 @@
-# FAL
+# FAL — Fundamentos de la Algoritmia
 
-Repositorio de estudio compartido para reunir y organizar el material que usamos para repasar: apuntes, ejercicios y ejercicios de examen. La idea es tenerlo todo en un mismo sitio, fácil de consultar y de mantener al día.
+Repositorio de estudio compartido para reunir y organizar el material de repaso de **Fundamentos de la Algoritmia**: apuntes, ejercicios y ejercicios de examen. La idea es tenerlo todo en un mismo sitio, fácil de consultar y de mantener al día.
 
 ## ¿Qué encontrarás aquí?
 
