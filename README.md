@@ -42,3 +42,6 @@ Cuando una aportación esté lista, la revisamos y la incorporamos a `main`. As�
 ## Formatos
 
 Podemos guardar los materiales en Markdown (`.md`) para apuntes y explicaciones, y usar PDF u otros formatos cuando convenga conservar el formato original de una hoja o examen.
+
+
+Para borrar archivos de ejecutable, poner esto en terminal : Remove-Item * -Include *.exe, *.obj, *.pdb, *.ilk
