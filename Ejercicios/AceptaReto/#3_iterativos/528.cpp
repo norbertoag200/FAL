@@ -40,11 +40,7 @@ long long multiplicacion(float v[], int n){/*return ret */
     return parejas ; 
 
 }
-/*
- Pos : ret =  # : 0 <= a < b < n : esValido(v[a],v[b])
-         
-*/
-
+/*  Pos : ret =  # : 0 <= a < b < n : esValido(v[a],v[b]) */
 
 void resuelveCaso(int n){
     float v[200000] ; 
